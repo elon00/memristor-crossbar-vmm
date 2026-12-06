@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms memristor_crossbar_vmm_reentrancy_blocked
+#print axioms memristor_crossbar_vmm_underpaid_rejected
+#print axioms memristor_crossbar_vmm_zero_owner_rejected
+#print axioms memristor_crossbar_vmm_mint_preserves_cap
+#print axioms memristor_crossbar_vmm_mint_conserves_supply_diff
+end LeanVerify
